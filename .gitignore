@@ -1,0 +1,13 @@
+build/
+dist/
+
+nbproject/private/
+nbbuild/
+nbdist/
+.nb-gradle/
+
+.idea/
+*.iml
+*.xml
+
+*.log

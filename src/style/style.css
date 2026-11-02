@@ -1,0 +1,55 @@
+node{
+    size : 30px;
+    text-alignment:center ;
+    text-size:20px;
+    text-color:white;
+    fill-color: #c97c68;
+}
+
+node.maternite {
+    fill-color: rgb(214,64,128);
+}
+
+node.bloc {
+    fill-color: rgb(212,48,48);
+}
+
+node.nutri {
+    fill-color: rgb(30,158,94);
+}
+
+edge{
+	fill-color: #57A6DE;
+	text-color: white;
+	text-alignment: center;
+	text-style: bold;
+	text-background-mode: plain; 
+    	text-background-color: #57A6DE; 
+    	text-padding: 3px;
+	size: 3px;
+}
+
+edge.cheminRapide {
+    fill-color: #FFD700;
+    size: 4px;
+}
+edge.cheminSur {
+    fill-color: #2ECC71;
+    size: 4px;
+}
+edge.tourneeRoute1 {
+    fill-color: #1E90FF;
+    size: 3px;
+}
+edge.tourneeRoute2 {
+    fill-color: #FF8C00;
+    size: 3px;
+}
+
+graph { 
+	fill-color: #F0F5FA; 
+}
+
+node.maternite{
+	fill-color: rgb(214,64,128);
+}
